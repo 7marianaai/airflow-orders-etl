@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ed1d9d16-9062-4fe3-ab82-e6c9d82fb0f1",
+    "date": "26.10.2026 11:15:52",
+    "customer_id": "62",
+    "total": "2722,07",
+    "status": " New "
+  },
+  {
+    "id": "ed1d9d16-9062-4fe3-ab82-e6c9d82fb0f1",
+    "date": "26.10.2026 11:15:52",
+    "customer_id": "62",
+    "total": "2722,07",
+    "status": " New "
+  },
+  {
+    "id": "0c83e786-d171-4cbd-a106-119ec40d31b5",
+    "date": "28.10.2026 22:31:30",
+    "customer_id": "91",
+    "total": null,
+    "status": " New "
+  }
+]

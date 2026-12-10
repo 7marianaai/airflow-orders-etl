@@ -1,0 +1,37 @@
+[
+  {
+    "id": "16f44881-5724-4955-b91d-ddd91389b372",
+    "date": "25.10.2026 22:22:22",
+    "customer_id": "72",
+    "total": "6696,95",
+    "status": "Delivered"
+  },
+  {
+    "id": "b437bdb5-a511-49bb-a060-a72424114258",
+    "date": "14.10.2026 23:04:49",
+    "customer_id": "92",
+    "total": "4806,68",
+    "status": "Delivered"
+  },
+  {
+    "id": "7608d942-5d11-4a9d-9e6c-9992b5fb12e0",
+    "date": "02.10.2026 04:49:24",
+    "customer_id": "55",
+    "total": "8899,76",
+    "status": " New "
+  },
+  {
+    "id": "de0279e1-7f9a-4098-8df0-5f2595f19a51",
+    "date": "20.10.2026 08:36:16",
+    "customer_id": "15",
+    "total": "9352,48",
+    "status": " Cancelled "
+  },
+  {
+    "id": "e01c683e-99a4-4df0-9de3-a361c0099eba",
+    "date": "25.10.2026 13:57:02",
+    "customer_id": "63",
+    "total": "8425,33",
+    "status": " Cancelled "
+  }
+]
